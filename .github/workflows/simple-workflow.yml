@@ -1,0 +1,11 @@
+name: Simple Demo Workflow # Name of your workflow
+on: [push] # Triggers the workflow on any push event to your repository
+
+jobs: # Defines the jobs within the workflow
+  explore-github-actions: # Name of the job
+    runs-on: ubuntu-latest # Specifies the runner environment (Ubuntu Linux in this case)
+    steps: # Defines the sequence of steps in the job
+      - name: Checkout Repository Code # Name of the step
+        uses: actions/checkout@v4 # Action to check out your repository code onto the runner
+      - name: Run a simple command # Name of the step
+        run: echo "Hello from GitHub Actions!" # Command to execute
